@@ -1,0 +1,37 @@
+EXTRA
+
+MONSTRES
+sorcier éradicateur des ténèbres
+magicien des ténèbres
+magicien à rafales x3
+dragon étoile naine planeter x2
+magicien sombre expérimenté x3
+morphojarre
+prêtre invocateur x2
+prophète de la création
+magicien de la foi
+vieux magicien vindicatif
+
+MAGIES
+explosion magique x3
+absorption de magie x2
+chemin illusien
+charge de l'âme
+épées de lumière révélatrice
+cage d'acier du cauchemar
+unité des magiciens
+charité gracieuse
+pot de cupidité
+voile de magie noire
+livre de magie de la puissance
+double invocation
+monster reborn
+
+PIEGES
+gagagabouclier x2
+chaines démoniaques
+annulation d'attaque
+cylindre magique
+cercle envoûtant
+sortilège de l'ombre
+force miroir

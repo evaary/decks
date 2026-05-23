@@ -1,0 +1,40 @@
+EXTRA
+dragon furieux chargeborrelle x2
+dragon booster x2
+dragon triple explosion x2
+dragon quadroborrelle x2
+dragon chargeborrelle x2
+zéroboros topologique
+
+MONSTRES
+dragon cartourokkette x2
+dragon magnarokkette x3
+dragon autorokkette x3
+dragon anesthrokkette x3
+dragon métalrokkette x2
+dragon explorokkette x2
+dragon argentorokkette x2
+rechargeur rokkette x2
+traceur rokkette x2
+dragon absorouteur x2
+veilleur du sanctuaire
+dragon checksum
+
+MAGIES
+lancement rapide x2
+fournisseur borrelle x2
+régénérateur borrelle x2
+amorce rapide x2
+explosion de pioche x2
+lancement secteur de boot x2
+changeur de carte
+
+PIEGES
+jarre d'avarice
+exploseur zéro day
+force miroir x2
+rafraichissement borrelle
+tourelle du lien x2
+échangeur tactique
+lanceur de force miroir
+execution de protocoles x2

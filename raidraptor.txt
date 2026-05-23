@@ -1,0 +1,43 @@
+EXTRA
+faucon lame bruleur
+faucon montant
+faucon révolutionnaire
+faucon flamboyant
+faucon canon satellite
+faucon étranger
+force strix
+aigle démon
+faucon forteresse finale
+faucon ultime
+
+MONSTRES
+vautour sauvage
+pie-grièche chantante
+pie-grièche frisottante x3
+pie-grièche aiguisée x2
+pie-grièche imitatrice x3
+pie-grièche volatilisée x3
+pie-grièche de la douleur
+dernière strix
+strix gouvernail
+strix survoltée
+crâne d'aigle
+napalm dragonius x3
+vautour nécro
+
+MAGIES
+force du raid magie-rang plus
+force du surpassement magie-rang plus
+force de la révolution magie-rang plus
+force d'âme absorbante magie-rang plus
+force du raptor magie-rang plus
+double force de la perte magie-rang plus
+appel
+nid
+massue raptor plus
+
+PIEGES
+retour x3
+réactivité x3
+rafale de raptor x2
+réplique

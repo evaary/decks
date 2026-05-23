@@ -1,0 +1,46 @@
+EXTRA
+conducteur de miracle héros xtra
+décimeur de terreur héros xtra
+homme-oiseau de feu
+éxecuteur phénix
+homme-oiseau de feu lumineux
+éxecuteur phénix lumineux
+tranchant sauvage
+chaman nécroïde
+anti plasma
+darkbright
+homme-oiseau sauvage
+l'illumination
+gaïa
+escuridao
+grande tornade
+zéro absolu
+maitre nova
+
+MONSTRES
+sparkman x2
+prisme x3
+coeur farouche x2
+tranchant x2
+nécrombre x2
+noueux
+burstinatrix x2
+avian x2
+océan x2
+
+MAGIES
+E appel de détresse x3
+R justice vertueuse
+polymérisation x3
+épées de lumières révélatrice x3
+changeur de carte
+renfort de l'armée x2
+fusion miraculeuse
+
+PIEGES
+évacuation forcée
+force miroir
+appel de l'être hanté x3
+épouvantail de ferraille x3
+contre-attaque des héros x2
+trappe sans fond

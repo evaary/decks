@@ -1,0 +1,42 @@
+version DGU2
+
+MONSTRES (20)
+magicien sombre
+magicienne des ténèbres
+magicien du chaos
+magicien chronique
+sorcier de la magie des ténèbres
+sauveur bacon
+conjurateur dimensionnel x2
+bâton du magicien x2
+guerrier au bouclier
+dragon étoile naine planeter x3
+morphojarre
+croque mort magique x2
+prophète de la création x2
+magicien de la foi
+
+
+MAGIES (12)
+dimension magique
+voile de magie noire x3
+forme du chaos
+magie brûlante des ténèbres
+sacrifice inutile
+sauvetage du magicien
+megamorphe
+alignement xyz
+diffusion ondulatoire
+pot de cupidité
+
+
+PIEGES (8)
+pioche de défense
+héritier talentueux
+chapeaux magiques
+sortilège de l'ombre
+chaines démoniaques
+cercle envoûtant
+compétence de percée
+attaque impénétrable
+

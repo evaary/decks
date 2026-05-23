@@ -1,0 +1,35 @@
+EXTRA
+cyber infini x2
+cyber nova x3
+
+MONSTRES - 20
+cyber dragon x3
+cyber drei x2
+cyber nachster x2
+cyber herz x2
+plateforme de soutien des engins lourds
+médiateur méchabot x3
+tortue electromag
+sauveur bacon
+visage necro x2
+naga cyber x2
+morphojarre
+
+MAGIES - 14
+machine de duplication
+cyber revsysteme x3
+pot de cupidité
+unité xyz
+tempete crackage aérien
+limiter removal
+un pour un
+explosion d'évolution
+sacrifice inutile
+destruction pioche
+unité cuirassée méchabot
+pioche de fer
+
+PIEGES - 6
+revanche mélange xyz x2
+lancement x3
+âme xyz
